@@ -1,7 +1,1 @@
-2026/01/04-19:18:31.044 1ca4 Recovering log #90
-2026/01/04-19:18:31.100 1ca4 Delete type=0 #90
-2026/01/04-19:18:31.100 1ca4 Delete type=3 #88
-2026/01/04-19:21:22.180 5c5c Level-0 table #95: started
-2026/01/04-19:21:22.180 5c5c Level-0 table #95: 0 bytes OK
-2026/01/04-19:21:22.184 5c5c Delete type=0 #93
-2026/01/04-19:21:22.206 5c5c Manual compaction at level-0 from '!actors!0CIdbLlynVLYX7Jf' @ 72057594037927935 : 1 .. '!folders!fPModozGjxux0cM4' @ 0 : 0; will stop at (end)
+2026/12/28-18:38:07.443 12e4 Delete type=3 #1
