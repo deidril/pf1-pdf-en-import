@@ -1,7 +1,5 @@
-2026/01/04-19:14:43.060 1ca4 Recovering log #81
-2026/01/04-19:14:43.073 1ca4 Delete type=0 #81
-2026/01/04-19:14:43.074 1ca4 Delete type=3 #79
-2026/01/04-19:17:25.509 5c5c Level-0 table #86: started
-2026/01/04-19:17:25.509 5c5c Level-0 table #86: 0 bytes OK
-2026/01/04-19:17:25.518 5c5c Delete type=0 #84
-2026/01/04-19:17:25.551 5c5c Manual compaction at level-0 from '!items!3Cuc5luAU8LJfYrV' @ 72057594037927935 : 1 .. '!items!wUUn6lCH2tYSRZkt' @ 0 : 0; will stop at (end)
+2026/12/28-18:38:07.459 12e4 Log #89: 0 ops saved to Table #90 OK
+2026/12/28-18:38:07.469 12e4 Archiving C:\foundrydatas\V11\Data\modules\pf1-pdf-en-import\packs\crypt-of-the-everflame\items/000089.log: OK
+2026/12/28-18:38:07.469 12e4 Table #44: 15 entries OK
+2026/12/28-18:38:07.478 12e4 Archiving C:\foundrydatas\V11\Data\modules\pf1-pdf-en-import\packs\crypt-of-the-everflame\items/MANIFEST-000087: OK
+2026/12/28-18:38:07.478 12e4 **** Repaired leveldb C:\foundrydatas\V11\Data\modules\pf1-pdf-en-import\packs\crypt-of-the-everflame\items; recovered 1 files; 20790 bytes. Some data may have been lost. ****
